@@ -1,0 +1,1862 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PQP · Intelligence Report — Mercaderismo Ultrex · Semanas 27-31 · Julio-Agosto 2026 · Vol. 07</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js">
+</script>
+<script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.0.0">
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+:root {
+    --p-navy: #0b2545;
+    --p-deep: #13315c;
+    --p-blue: #1d4e89;
+    --p-sky: #2e86ab;
+    --p-aqua: #52b6c9;
+    --p-mint: #7ec8b1;
+    --p-fresh: #a8dadc;
+    --p-lav: #eef4f8;
+    --p-white: #ffffff;
+    --p-gray: #64748b;
+    --p-gray2: #94a3b8;
+    --p-border: #e5ebf1;
+    --p-line: #eef2f6;
+    --p-soft: #f4f9fc;
+    --p-green: #0e7a5f;
+    --p-orange: #a86a1a;
+    --p-red: #a12b2b;
+    --p-gold: #a37b3a;
+    --p-plum: #6b4e88;
+}
+* {
+    box-sizing: border-box;
+}
+html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: var(--p-soft);
+    color: var(--p-navy);
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    letter-spacing: -0.005em;
+}
+
+/* ================= HERO ================= */
+.hero {
+    height: 580px;
+    background: linear-gradient(125deg, rgba(11, 37, 69, 0.90) 0%, rgba(19, 49, 92, 0.82) 50%, rgba(46, 134, 171, 0.55) 100%),
+        url('https://images.unsplash.com/photo-1595079676339-1534801ad6cf?auto=format&fit=crop&w=2200&q=90') center/cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    position: relative;
+}
+.hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 5px;
+    background: linear-gradient(90deg, var(--p-aqua), var(--p-mint), var(--p-fresh));
+}
+.hero::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 120px;
+    background: linear-gradient(180deg, transparent, var(--p-soft));
+}
+.hero-topbar {
+    position: absolute;
+    top: 30px;
+    left: 50px;
+    right: 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.7rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.72);
+    font-weight: 600;
+    z-index: 3;
+}
+.hero-topbar .brand-mark {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+}
+.hero-topbar .brand-mark .mk {
+    width: 32px;
+    height: 32px;
+    border: 1.5px solid rgba(255, 255, 255, 0.85);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 900;
+    font-size: 0.85rem;
+    letter-spacing: 0;
+}
+.hero-topbar .meta {
+    display: flex;
+    gap: 40px;
+}
+.hero-topbar .meta div span:first-child {
+    color: rgba(255, 255, 255, 0.55);
+    margin-right: 8px;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    padding: 0 40px;
+    max-width: 1080px;
+}
+.hero .brand-line {
+    font-size: 0.75rem;
+    letter-spacing: 8px;
+    text-transform: uppercase;
+    color: var(--p-fresh);
+    font-weight: 700;
+    margin-bottom: 22px;
+}
+.hero h1 {
+    font-size: 5.4rem;
+    font-weight: 900;
+    margin: 0;
+    letter-spacing: -3px;
+    line-height: 1;
+    text-shadow: 0 4px 30px rgba(0, 0, 0, 0.30);
+}
+.hero h1 .lit {
+    font-weight: 300;
+    color: rgba(255, 255, 255, 0.85);
+}
+.hero h1 .accent {
+    background: linear-gradient(90deg, var(--p-fresh), var(--p-mint));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+.hero .subtitle {
+    font-size: 0.95rem;
+    text-transform: uppercase;
+    letter-spacing: 10px;
+    margin-top: 30px;
+    font-weight: 600;
+    color: var(--p-fresh);
+}
+.hero .hero-facts {
+    display: flex;
+    gap: 60px;
+    justify-content: center;
+    margin-top: 45px;
+    padding-top: 30px;
+    border-top: 1px solid rgba(255, 255, 255, 0.18);
+    max-width: 720px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.hero .hero-facts div .n {
+    font-size: 1.9rem;
+    font-weight: 800;
+    color: white;
+    line-height: 1;
+    letter-spacing: -1px;
+}
+.hero .hero-facts div .l {
+    font-size: 0.66rem;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.72);
+    margin-top: 8px;
+    font-weight: 600;
+}
+
+/* ================= CONTAINER ================= */
+.container {
+    max-width: 1360px;
+    margin: -90px auto 0;
+    padding: 0 20px;
+    position: relative;
+    z-index: 3;
+}
+
+/* ================= EXECUTIVE SUMMARY ================= */
+.exec-summary {
+    background: var(--p-white);
+    padding: 60px;
+    border-radius: 4px;
+    box-shadow: 0 25px 55px -10px rgba(11, 37, 69, 0.14);
+    margin-bottom: 45px;
+    border: 1px solid var(--p-border);
+    position: relative;
+    overflow: hidden;
+}
+.exec-summary::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--p-blue), var(--p-aqua), var(--p-mint));
+}
+.exec-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    border-bottom: 1px solid var(--p-line);
+    padding-bottom: 24px;
+    margin-bottom: 44px;
+}
+.exec-head .kicker {
+    font-size: 0.7rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--p-gray);
+    font-weight: 700;
+}
+.exec-head h2 {
+    font-size: 1.7rem;
+    margin: 0;
+    font-weight: 800;
+    letter-spacing: -1px;
+    color: var(--p-navy);
+}
+
+.exec-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px 50px;
+}
+.exec-item {
+    display: flex;
+    gap: 20px;
+}
+.exec-item.span2 {
+    grid-column: 1 / -1;
+}
+.exec-item .ico {
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: var(--p-lav);
+    color: var(--p-blue);
+    border-radius: 4px;
+    font-size: 1rem;
+}
+.exec-item h4 {
+    margin: 0 0 8px;
+    color: var(--p-navy);
+    text-transform: uppercase;
+    font-size: 0.72rem;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+.exec-item p {
+    margin: 0;
+    font-size: 0.9rem;
+    line-height: 1.65;
+    color: var(--p-gray);
+}
+.exec-item p strong {
+    color: var(--p-navy);
+    font-weight: 700;
+}
+
+/* ================= SPOTLIGHT ================= */
+.spotlight {
+    background: linear-gradient(125deg, var(--p-navy) 0%, var(--p-deep) 55%, var(--p-blue) 100%);
+    color: white;
+    border-radius: 4px;
+    padding: 44px 50px;
+    margin-bottom: 45px;
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 30px;
+    box-shadow: 0 20px 45px rgba(11, 37, 69, 0.25);
+    position: relative;
+    overflow: hidden;
+}
+.spotlight::after {
+    content: '';
+    position: absolute;
+    top: -120px;
+    right: -120px;
+    width: 320px;
+    height: 320px;
+    background: radial-gradient(circle, rgba(168, 218, 220, 0.20), transparent 70%);
+    border-radius: 50%;
+}
+.sp-stat {
+    text-align: left;
+    border-right: 1px solid rgba(255, 255, 255, 0.14);
+    padding-right: 20px;
+    position: relative;
+    z-index: 1;
+}
+.sp-stat:last-child {
+    border-right: none;
+}
+.sp-stat .sp-lbl {
+    font-size: 0.62rem;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: var(--p-fresh);
+    font-weight: 700;
+    margin-bottom: 14px;
+    opacity: 0.9;
+}
+.sp-stat h2 {
+    font-size: 2.7rem;
+    font-weight: 800;
+    margin: 0;
+    color: white;
+    letter-spacing: -1.5px;
+    line-height: 1;
+}
+.sp-stat h2 small {
+    font-size: 1rem;
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.6);
+    margin-left: 4px;
+}
+.sp-stat .sp-sub {
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.62);
+    margin-top: 12px;
+    line-height: 1.5;
+    font-weight: 500;
+}
+
+/* ================= SECTION ================= */
+.section-hero {
+    display: flex;
+    align-items: baseline;
+    gap: 22px;
+    margin: 70px 0 6px;
+}
+.section-hero .num {
+    font-size: 0.7rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: var(--p-gray);
+    font-weight: 800;
+    padding: 6px 12px;
+    border: 1px solid var(--p-border);
+    border-radius: 2px;
+}
+.section-title {
+    font-size: 2.3rem;
+    font-weight: 800;
+    text-align: left;
+    color: var(--p-navy);
+    margin: 0;
+    letter-spacing: -1.2px;
+    line-height: 1.1;
+}
+.section-title em {
+    font-style: normal;
+    color: var(--p-blue);
+    font-weight: 800;
+}
+.section-sub {
+    color: var(--p-gray);
+    font-size: 0.95rem;
+    margin: 14px 0 34px;
+    max-width: 880px;
+    line-height: 1.65;
+}
+.subsection-title {
+    font-size: 1.3rem;
+    font-weight: 800;
+    color: var(--p-navy);
+    margin: 44px 0 10px;
+    letter-spacing: -0.4px;
+}
+
+/* ================= KPI ================= */
+.kpi-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 26px;
+}
+.kpi-card {
+    background: var(--p-white);
+    padding: 28px 26px;
+    border-radius: 4px;
+    border: 1px solid var(--p-border);
+    transition: 0.2s;
+    position: relative;
+}
+.kpi-card:hover {
+    border-color: var(--p-blue);
+    transform: translateY(-3px);
+    box-shadow: 0 15px 30px rgba(11, 37, 69, 0.08);
+}
+.kpi-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 2px;
+    width: 40px;
+    background: var(--p-blue);
+}
+.kpi-card .k-ico {
+    width: 32px;
+    height: 32px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--p-blue);
+    font-size: 1rem;
+}
+.kpi-card .k-lbl {
+    font-size: 0.66rem;
+    font-weight: 800;
+    color: var(--p-gray);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+.kpi-card h3 {
+    font-size: 2.5rem;
+    margin: 0;
+    color: var(--p-navy);
+    font-weight: 800;
+    letter-spacing: -1.5px;
+    line-height: 1;
+}
+.kpi-card h3 small {
+    font-size: 1rem;
+    font-weight: 500;
+    color: var(--p-gray);
+    margin-left: 3px;
+}
+.kpi-card .k-note {
+    font-size: 0.78rem;
+    color: var(--p-gray);
+    margin-top: 16px;
+    padding-top: 14px;
+    border-top: 1px solid var(--p-line);
+    line-height: 1.55;
+}
+
+.kpi-card.pos::before,
+.kpi-card.pos h3,
+.kpi-card.pos .k-ico {
+    color: var(--p-green);
+    background-color: transparent;
+}
+.kpi-card.pos::before {
+    background: var(--p-green);
+}
+.kpi-card.warn::before,
+.kpi-card.warn h3,
+.kpi-card.warn .k-ico {
+    color: var(--p-orange);
+}
+.kpi-card.warn::before {
+    background: var(--p-orange);
+}
+.kpi-card.neg::before,
+.kpi-card.neg h3,
+.kpi-card.neg .k-ico {
+    color: var(--p-red);
+}
+.kpi-card.neg::before {
+    background: var(--p-red);
+}
+.kpi-card.plum::before,
+.kpi-card.plum h3,
+.kpi-card.plum .k-ico {
+    color: var(--p-plum);
+}
+.kpi-card.plum::before {
+    background: var(--p-plum);
+}
+
+/* ================= FUNCTION BLOCKS (Mercadeo / Impulso) ================= */
+.func-wrap {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 26px;
+    margin-bottom: 26px;
+}
+.func-block {
+    background: var(--p-white);
+    border: 1px solid var(--p-border);
+    border-radius: 4px;
+    padding: 32px;
+    border-top: 3px solid var(--p-blue);
+}
+.func-block.impulso {
+    border-top-color: var(--p-orange);
+}
+.func-block .func-head {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+.func-block .func-ico {
+    width: 36px;
+    height: 36px;
+    border-radius: 4px;
+    background: var(--p-lav);
+    color: var(--p-blue);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1rem;
+}
+.func-block.impulso .func-ico {
+    color: var(--p-orange);
+    background: #f7edd6;
+}
+.func-block h3 {
+    margin: 0;
+    font-size: 1.2rem;
+    color: var(--p-navy);
+    font-weight: 800;
+    letter-spacing: -0.4px;
+}
+.func-block .func-sub {
+    font-size: 0.62rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: var(--p-gray);
+    font-weight: 700;
+    margin-top: 2px;
+}
+.func-list {
+    display: flex;
+    flex-direction: column;
+}
+.func-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding: 14px 0;
+    border-bottom: 1px solid var(--p-line);
+}
+.func-row:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+.func-row .fr-lbl {
+    font-size: 0.87rem;
+    color: var(--p-gray);
+    font-weight: 500;
+}
+.func-row .fr-val {
+    font-size: 1.15rem;
+    font-weight: 800;
+    color: var(--p-navy);
+    font-variant-numeric: tabular-nums;
+}
+.func-note {
+    margin-top: 20px;
+    padding-top: 18px;
+    border-top: 1px solid var(--p-line);
+    font-size: 0.82rem;
+    color: var(--p-gray);
+    line-height: 1.6;
+}
+.func-note strong {
+    color: var(--p-navy);
+}
+
+/* ================= CHARTS ================= */
+.chart-box {
+    background: var(--p-white);
+    padding: 36px;
+    border-radius: 4px;
+    border: 1px solid var(--p-border);
+    width: 100%;
+    margin-bottom: 26px;
+}
+.chart-box .cb-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 6px;
+}
+.chart-box h3 {
+    margin: 0;
+    font-size: 1.15rem;
+    color: var(--p-navy);
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+.chart-box .cb-tag {
+    font-size: 0.62rem;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: var(--p-gray);
+    font-weight: 700;
+}
+.chart-box .cb-sub {
+    font-size: 0.85rem;
+    color: var(--p-gray);
+    margin: 0 0 26px;
+    line-height: 1.6;
+    max-width: 780px;
+}
+.chart-container {
+    height: 400px;
+    width: 100%;
+    position: relative;
+}
+.chart-container-tall {
+    height: 460px;
+    width: 100%;
+    position: relative;
+}
+.chart-container-sm {
+    height: 300px;
+    width: 100%;
+    position: relative;
+}
+.chart-split {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 26px;
+    margin-bottom: 26px;
+}
+
+/* ================= HEATMAP ================= */
+.heatmap-wrap {
+    background: var(--p-white);
+    padding: 40px;
+    border-radius: 4px;
+    border: 1px solid var(--p-border);
+    margin-bottom: 26px;
+}
+.heatmap-wrap .cb-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 6px;
+}
+.heatmap-wrap h3 {
+    margin: 0;
+    font-size: 1.15rem;
+    color: var(--p-navy);
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+.heatmap-wrap .cb-tag {
+    font-size: 0.62rem;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: var(--p-gray);
+    font-weight: 700;
+}
+.heatmap-wrap .cb-sub {
+    font-size: 0.85rem;
+    color: var(--p-gray);
+    margin: 0 0 30px;
+    line-height: 1.6;
+    max-width: 820px;
+}
+.heatmap {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 230px repeat(5, 1fr) 80px;
+    gap: 4px;
+}
+.hm-col-header {
+    font-size: 0.68rem;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--p-gray);
+    font-weight: 800;
+    text-align: center;
+    padding: 8px 4px 14px;
+    border-bottom: 1px solid var(--p-line);
+}
+.hm-row-header {
+    padding: 14px 10px;
+    font-size: 0.83rem;
+    color: var(--p-navy);
+    font-weight: 700;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.hm-row-header small {
+    display: block;
+    font-size: 0.7rem;
+    color: var(--p-gray);
+    font-weight: 500;
+    margin-top: 3px;
+}
+.hm-cell {
+    min-height: 40px;
+    border-radius: 3px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 0.83rem;
+    background: var(--p-line);
+    color: var(--p-gray2);
+    transition: 0.2s;
+    position: relative;
+}
+.hm-cell:hover {
+    transform: scale(1.06);
+    z-index: 2;
+    box-shadow: 0 6px 16px rgba(11, 37, 69, 0.18);
+}
+.hm-cell.h0 {
+    background: #f4f7fa;
+    color: var(--p-gray2);
+}
+.hm-cell.h1 {
+    background: #d9e6ee;
+    color: var(--p-navy);
+}
+.hm-cell.h2 {
+    background: #a8c7de;
+    color: white;
+}
+.hm-cell.h3 {
+    background: var(--p-blue);
+    color: white;
+}
+.hm-cell.h4 {
+    background: var(--p-navy);
+    color: white;
+}
+.hm-cell.hv {
+    background: var(--p-green);
+    color: white;
+}
+.hm-cell.hv::after {
+    content: '';
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    width: 6px;
+    height: 6px;
+    background: white;
+    border-radius: 50%;
+}
+.hm-total {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    color: var(--p-navy);
+    background: var(--p-soft);
+    font-size: 1.05rem;
+    border-left: 1px solid var(--p-line);
+}
+.hm-legend {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 30px;
+    padding-top: 22px;
+    border-top: 1px solid var(--p-line);
+    font-size: 0.78rem;
+    color: var(--p-gray);
+}
+.hm-legend .scale {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.hm-legend .scale-boxes {
+    display: flex;
+    gap: 3px;
+}
+.hm-legend .scale-boxes span {
+    width: 22px;
+    height: 12px;
+    border-radius: 2px;
+}
+.hm-legend .note-item {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+.hm-legend .dot {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--p-green);
+    position: relative;
+}
+.hm-legend .dot::after {
+    content: '';
+    position: absolute;
+    top: 2px;
+    right: 2px;
+    width: 3px;
+    height: 3px;
+    background: white;
+    border-radius: 50%;
+}
+
+/* ================= TABLES ================= */
+.table-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 26px;
+    margin-bottom: 30px;
+}
+.table-container {
+    background: white;
+    padding: 32px;
+    border-radius: 4px;
+    border: 1px solid var(--p-border);
+}
+.table-container.full {
+    grid-column: 1 / -1;
+}
+.table-container h3 {
+    margin: 0 0 4px;
+    font-size: 1.05rem;
+    color: var(--p-navy);
+    font-weight: 800;
+    letter-spacing: -0.3px;
+}
+.table-container .tbl-sub {
+    margin: 0 0 20px;
+    font-size: 0.8rem;
+    color: var(--p-gray);
+    line-height: 1.5;
+}
+.table-data {
+    width: 100%;
+    border-collapse: collapse;
+}
+.table-data th {
+    text-align: left;
+    padding: 12px 8px 12px 0;
+    color: var(--p-gray);
+    border-bottom: 1px solid var(--p-navy);
+    font-size: 0.66rem;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 800;
+}
+.table-data td {
+    padding: 13px 8px 13px 0;
+    border-bottom: 1px solid var(--p-line);
+    font-size: 0.87rem;
+    font-weight: 500;
+    color: var(--p-navy);
+}
+.table-data tr:last-child td {
+    border-bottom: none;
+    border-top: 1px solid var(--p-navy);
+    font-weight: 800;
+    padding-top: 16px;
+    color: var(--p-blue);
+}
+.table-data .num {
+    text-align: right;
+    font-variant-numeric: tabular-nums;
+    font-weight: 700;
+}
+.pill {
+    display: inline-block;
+    padding: 3px 10px;
+    font-size: 0.66rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-radius: 2px;
+    border: 1px solid;
+}
+.pill.neutral {
+    background: var(--p-lav);
+    color: var(--p-gray);
+    border-color: var(--p-border);
+}
+.pill.accent {
+    background: #dbe7f0;
+    color: var(--p-blue);
+    border-color: #b9cfdf;
+}
+.pill.pos {
+    background: #e0efe9;
+    color: var(--p-green);
+    border-color: #b8dbcc;
+}
+.pill.warn {
+    background: #f7edd6;
+    color: var(--p-orange);
+    border-color: #e2c896;
+}
+.pill.neg {
+    background: #f4dcdc;
+    color: var(--p-red);
+    border-color: #e0b1b1;
+}
+
+/* ================= STRATEGY BOX ================= */
+.strategy-box {
+    background: linear-gradient(135deg, var(--p-navy) 0%, var(--p-deep) 55%, var(--p-blue) 100%);
+    color: white;
+    padding: 60px 55px;
+    border-radius: 4px;
+    margin-bottom: 55px;
+    position: relative;
+    overflow: hidden;
+}
+.strategy-box::before {
+    content: '';
+    position: absolute;
+    top: -80px;
+    right: -80px;
+    width: 340px;
+    height: 340px;
+    background: radial-gradient(circle, rgba(126, 200, 177, 0.15), transparent 70%);
+    border-radius: 50%;
+}
+.strategy-box .kick {
+    font-size: 0.7rem;
+    letter-spacing: 3.5px;
+    text-transform: uppercase;
+    color: var(--p-fresh);
+    font-weight: 700;
+    margin-bottom: 16px;
+    position: relative;
+}
+.strategy-box h3 {
+    font-size: 1.9rem;
+    margin: 0 0 12px;
+    color: white;
+    font-weight: 800;
+    letter-spacing: -1px;
+    position: relative;
+}
+.strategy-box .sub {
+    color: rgba(255, 255, 255, 0.75);
+    margin: 0 0 40px;
+    font-size: 0.98rem;
+    max-width: 720px;
+    line-height: 1.65;
+    position: relative;
+}
+.strat-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+    position: relative;
+}
+.strat-item {
+    padding: 24px 26px;
+    border-left: 2px solid var(--p-fresh);
+    background: rgba(255, 255, 255, 0.02);
+}
+.strat-item h6 {
+    color: var(--p-fresh);
+    font-size: 0.68rem;
+    margin: 0 0 12px;
+    text-transform: uppercase;
+    font-weight: 800;
+    letter-spacing: 2px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.strat-item h6 .st-ico {
+    width: 24px;
+    height: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--p-fresh);
+    font-size: 0.85rem;
+}
+.strat-item p {
+    font-size: 0.88rem;
+    opacity: 0.9;
+    line-height: 1.65;
+    margin: 0;
+    color: rgba(255, 255, 255, 0.85);
+}
+
+/* ================= FOOTER ================= */
+.foot {
+    background: linear-gradient(135deg, var(--p-navy), var(--p-deep) 60%, var(--p-blue));
+    color: white;
+    padding: 90px 0 40px;
+    margin-top: 70px;
+    width: 100vw;
+    position: relative;
+    left: 50%;
+    right: 50%;
+    margin-left: -50vw;
+    margin-right: -50vw;
+}
+.foot-in {
+    max-width: 1300px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+.foot-top {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1fr;
+    gap: 60px;
+    padding-bottom: 55px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+.foot-brand {
+    font-size: 3.2rem;
+    font-weight: 900;
+    letter-spacing: -1.5px;
+    line-height: 1;
+    margin: 0 0 14px;
+}
+.foot-brand .accent {
+    background: linear-gradient(90deg, var(--p-fresh), var(--p-mint));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+}
+.foot-brand-sub {
+    font-size: 0.7rem;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.55);
+    font-weight: 600;
+}
+.foot-col h6 {
+    font-size: 0.66rem;
+    letter-spacing: 2.5px;
+    text-transform: uppercase;
+    color: var(--p-fresh);
+    font-weight: 800;
+    margin: 0 0 18px;
+}
+.foot-col p {
+    font-size: 0.87rem;
+    line-height: 1.65;
+    color: rgba(255, 255, 255, 0.72);
+    margin: 0 0 8px;
+}
+.foot-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 26px;
+    font-size: 0.68rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.42);
+    font-weight: 600;
+}
+
+@media (max-width: 1024px) {
+    .exec-grid,
+    .strat-grid,
+    .chart-split,
+    .func-wrap {
+        grid-template-columns: 1fr;
+    }
+    .table-wrapper,
+    .foot-top {
+        grid-template-columns: 1fr;
+    }
+    .spotlight {
+        grid-template-columns: 1fr 1fr;
+    }
+    .sp-stat {
+        border-right: none;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+        padding-bottom: 20px;
+    }
+    .kpi-row {
+        grid-template-columns: 1fr 1fr;
+    }
+    .hero h1 {
+        font-size: 3.2rem;
+    }
+    .heatmap {
+        grid-template-columns: 150px repeat(5, 1fr) 60px;
+    }
+    .hero-topbar {
+        display: none;
+    }
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+    <div class="hero-topbar">
+        <div class="brand-mark"><div class="mk">P</div><span>PQP · Intelligence</span></div>
+        <div class="meta">
+            <div><span>Vol.</span><b>07</b></div>
+            <div><span>Corte</span><b>01 · 08 · 26</b></div>
+            <div><span>Alcance</span><b>Interno</b></div>
+        </div>
+    </div>
+    <div class="hero-content">
+        <div class="brand-line">Portafolio Ultrex · Canal Tradicional</div>
+        <h1><span class="lit">Radar</span> <span class="accent">Mensual</span></h1>
+        <p class="subtitle">Intelligence Report · Ruta Mercaderismo Medellín · Bello · Niquía</p>
+        <div class="hero-facts">
+            <div><div class="n">97</div><div class="l">Visitas</div></div>
+            <div><div class="n">18</div><div class="l">Puntos de venta</div></div>
+            <div><div class="n">10</div><div class="l">Categorías</div></div>
+            <div><div class="n">$85.6 M</div><div class="l">Pipeline</div></div>
+        </div>
+    </div>
+</header>
+
+<div class="container">
+
+    <!-- EXECUTIVE SUMMARY -->
+    <section class="exec-summary">
+        <div class="exec-head">
+            <span class="kicker">Resumen ejecutivo · Semanas 27-31 · 01 de julio al 01 de agosto 2026 · Corte sábado</span>
+            <h2>Los cinco puntos del corte</h2>
+        </div>
+        <div class="exec-grid">
+            <div class="exec-item">
+                <div class="ico"><i class="fa-regular fa-map"></i></div>
+                <div>
+                    <h4>01 · Cobertura y visitas</h4>
+                    <p>97 visitas en 18 PDVs, dos más que el corte anterior: la ruta sumó Maxiofertas Copacabana y Supermercado Mundo Oferta. Cadencia de 3.7 visitas al día, sin ninguna semana por debajo de las 14.</p>
+                </div>
+            </div>
+            <div class="exec-item">
+                <div class="ico"><i class="fa-solid fa-scale-balanced"></i></div>
+                <div>
+                    <h4>02 · Mercadeo cubierto, impulso rezagado</h4>
+                    <p>Inventario registrado en 97% de las visitas. La venta cerrada sigue en una de cada cuatro. Es la misma brecha del corte pasado, todavía sin moverse.</p>
+                </div>
+            </div>
+            <div class="exec-item">
+                <div class="ico"><i class="fa-solid fa-tag"></i></div>
+                <div>
+                    <h4>03 · Precios: la mejora no se sostuvo</h4>
+                    <p>Fuera de rango bajó de 28.6% a menos del 10% en las semanas 28 y 29. En la última semana volvió a subir a 29.2%, con dos precios estancados (Mercados y Carnes O.R, Maxiofertas Niquía) que llevan un mes sin corregirse.</p>
+                </div>
+            </div>
+            <div class="exec-item">
+                <div class="ico"><i class="fa-solid fa-truck-ramp-box"></i></div>
+                <div>
+                    <h4>04 · Evacuador: funcionó tres de cuatro veces</h4>
+                    <p>De las ventas con valor registrado por encima de $30.000, tres activaron el Evacuador (ticket promedio $139.743) y una no (La 80 Cabañas, $41.900, 1 de agosto). No es un error grave, pero vale confirmar por qué esa venta no lo activó.</p>
+                </div>
+            </div>
+            <div class="exec-item">
+                <div class="ico"><i class="fa-solid fa-box-open"></i></div>
+                <div>
+                    <h4>05 · Agotados por tipología: mismo patrón que el mes pasado</h4>
+                    <p>Cadena Dinastía sigue con la peor tasa (3.1 agotados por visita) e Independiente concentra el mayor volumen (81 de 158). Los números casi no se movieron frente al corte anterior — el problema no es nuevo, es persistente.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SPOTLIGHT KPI -->
+    <div class="spotlight">
+        <div class="sp-stat">
+            <div class="sp-lbl">Efectividad</div>
+            <h2>24.7<small>%</small></h2>
+            <div class="sp-sub">24 ventas cerradas / 97 visitas</div>
+        </div>
+        <div class="sp-stat">
+            <div class="sp-lbl">Ventas efectivas</div>
+            <h2>124 <small>uds.</small></h2>
+            <div class="sp-sub">48% del volumen en Mercados y Carnes O.R</div>
+        </div>
+        <div class="sp-stat">
+            <div class="sp-lbl">Precios fuera de rango</div>
+            <h2>22.5<small>%</small></h2>
+            <div class="sp-sub">32 de 142 chequeos, más 17 sin marcar</div>
+        </div>
+        <div class="sp-stat">
+            <div class="sp-lbl">Pipeline sugerido</div>
+            <h2>$85.6<small>M</small></h2>
+            <div class="sp-sub">Repartido en 13 de los 18 PDVs</div>
+        </div>
+        <div class="sp-stat">
+            <div class="sp-lbl">Cobertura POP</div>
+            <h2>50<small>%</small></h2>
+            <div class="sp-sub">9 de 18 PDVs con material activado</div>
+        </div>
+    </div>
+
+    <!-- SECCIÓN 01 · COBERTURA Y VISITAS -->
+    <div class="section-hero">
+        <div class="num">01</div>
+        <h2 class="section-title">Cobertura y <em>visitas realizadas</em></h2>
+    </div>
+    <p class="section-sub">El corte sigue cerrando en sábado. Este volumen junta cinco semanas, de la 27 a la 31, del 1 de julio al 1 de agosto. La ruta pasó de 16 a 18 puntos de venta: se sumaron Maxiofertas Copacabana y Supermercado Mundo Oferta, los dos en su primera visita del corte.</p>
+
+    <div class="kpi-row">
+        <div class="kpi-card">
+            <div class="k-ico"><i class="fa-regular fa-calendar-days"></i></div>
+            <div class="k-lbl">Visitas / día</div>
+            <h3>3.7</h3>
+            <div class="k-note">97 visitas en 26 días operativos. La cadencia se mantiene prácticamente igual a la del corte anterior.</div>
+        </div>
+        <div class="kpi-card">
+            <div class="k-ico"><i class="fa-regular fa-map"></i></div>
+            <div class="k-lbl">Cobertura de ruta</div>
+            <h3>18<small>/18</small></h3>
+            <div class="k-note">Los dos PDVs nuevos ya recibieron su primera visita.</div>
+        </div>
+        <div class="kpi-card">
+            <div class="k-ico"><i class="fa-regular fa-circle-check"></i></div>
+            <div class="k-lbl">Conversión</div>
+            <h3>24.7<small>%</small></h3>
+            <div class="k-note">Sube a 51.1% si se cuentan solo las 47 visitas donde de verdad hubo intento de venta (Sí + No).</div>
+        </div>
+        <div class="kpi-card warn">
+            <div class="k-ico"><i class="fa-regular fa-circle-question"></i></div>
+            <div class="k-lbl">No-venta</div>
+            <h3>23.7<small>%</small></h3>
+            <div class="k-note">23 casos. Subió frente al corte pasado, pero gran parte es una actividad nueva de campo — ver la tabla.</div>
+        </div>
+    </div>
+
+    <div class="chart-box">
+        <div class="cb-head">
+            <h3>Cadencia diaria de la ruta</h3>
+            <div class="cb-tag">Fig. 01</div>
+        </div>
+        <p class="cb-sub">Las 97 visitas del corte, por día calendario. Cada color agrupa una semana operativa. Ninguna semana bajó de 14 visitas, y la última (S31) fue la segunda más activa del mes con 21.</p>
+        <div class="chart-container"><canvas id="chartCadencia"></canvas></div>
+    </div>
+
+    <!-- HEATMAP MATRIX -->
+    <div class="heatmap-wrap">
+        <div class="cb-head">
+            <h3>Matriz de actividad · Punto de venta × semana</h3>
+            <div class="cb-tag">Fig. 02</div>
+        </div>
+        <p class="cb-sub">Visitas por PDV y semana. El verde marca semanas con venta cerrada en ese punto. Los dos PDVs nuevos aparecen al final de la tabla, con una sola visita cada uno.</p>
+
+        <div class="heatmap">
+            <div></div>
+            <div class="hm-col-header">Sem. 27</div>
+            <div class="hm-col-header">Sem. 28</div>
+            <div class="hm-col-header">Sem. 29</div>
+            <div class="hm-col-header">Sem. 30</div>
+            <div class="hm-col-header">Sem. 31</div>
+            <div class="hm-col-header">Total</div>
+
+            <div class="hm-row-header">La 80 Cabañas<small>PDV más visitado del corte</small></div>
+            <div class="hm-cell hv">3</div>
+            <div class="hm-cell hv">4</div>
+            <div class="hm-cell hv">2</div>
+            <div class="hm-cell hv">3</div>
+            <div class="hm-cell hv">4</div>
+            <div class="hm-total">16</div>
+
+            <div class="hm-row-header">Mercados y Carnes O.R<small>Precio estancado desde el 22 jul</small></div>
+            <div class="hm-cell hv">3</div>
+            <div class="hm-cell hv">3</div>
+            <div class="hm-cell hv">3</div>
+            <div class="hm-cell h2">2</div>
+            <div class="hm-cell h2">2</div>
+            <div class="hm-total">13</div>
+
+            <div class="hm-row-header">Maxiofertas Niquía<small>Precio estancado en +35%</small></div>
+            <div class="hm-cell h1">1</div>
+            <div class="hm-cell hv">3</div>
+            <div class="hm-cell h2">2</div>
+            <div class="hm-cell hv">2</div>
+            <div class="hm-cell hv">3</div>
+            <div class="hm-total">11</div>
+
+            <div class="hm-row-header">Comerc. La 2000<small>Encontró un error de codificación de promo</small></div>
+            <div class="hm-cell h2">2</div>
+            <div class="hm-cell hv">3</div>
+            <div class="hm-cell h1">1</div>
+            <div class="hm-cell hv">1</div>
+            <div class="hm-cell h2">2</div>
+            <div class="hm-total">9</div>
+
+            <div class="hm-row-header">Dinastía Plaza De Flores<small>Sin venta cerrada hasta S31</small></div>
+            <div class="hm-cell h0">·</div>
+            <div class="hm-cell h1">1</div>
+            <div class="hm-cell h2">2</div>
+            <div class="hm-cell h2">2</div>
+            <div class="hm-cell hv">2</div>
+            <div class="hm-total">7</div>
+
+            <div class="hm-row-header">La Chinca Bello<small>Cobertura pareja</small></div>
+            <div class="hm-cell h0">·</div>
+            <div class="hm-cell hv">2</div>
+            <div class="hm-cell hv">1</div>
+            <div class="hm-cell hv">2</div>
+            <div class="hm-cell h1">1</div>
+            <div class="hm-total">6</div>
+
+            <div class="hm-row-header">Dinastía San Javier<small>Cadena · sin venta</small></div>
+            <div class="hm-cell h1">1</div>
+            <div class="hm-cell h1">1</div>
+            <div class="hm-cell h1">1</div>
+            <div class="hm-cell hv">1</div>
+            <div class="hm-cell h0">·</div>
+            <div class="hm-total">4</div>
+
+            <div class="hm-row-header">La Bendición<small>Cobertura pareja</small></div>
+            <div class="hm-cell h1">1</div>
+            <div class="hm-cell h1">1</div>
+            <div class="hm-cell h1">1</div>
+            <div class="hm-cell h1">1</div>
+            <div class="hm-cell h0">·</div>
+            <div class="hm-total">4</div>
+
+            <div class="hm-row-header">Tropiexpress<small>Cobertura pareja</small></div>
+            <div class="hm-cell h1">1</div>
+            <div class="hm-cell h1">1</div>
+            <div class="hm-cell h1">1</div>
+            <div class="hm-cell h0">·</div>
+            <div class="hm-cell h1">1</div>
+            <div class="hm-total">4</div>
+
+            <div class="hm-row-header">Mercados La Raza<small>Cobertura pareja</small></div>
+            <div class="hm-cell h0">·</div>
+            <div class="hm-cell h1">1</div>
+            <div class="hm-cell h1">1</div>
+            <div class="hm-cell h1">1</div>
+            <div class="hm-cell h1">1</div>
+            <div class="hm-total">4</div>
+
+            <div class="hm-row-header">Merca Alex<small>El que más empeoró en agotados</small></div>
+            <div class="hm-cell h0">·</div>
+            <div class="hm-cell h1">1</div>
+            <div class="hm-cell h1">1</div>
+            <div class="hm-cell h1">1</div>
+            <div class="hm-cell h1">1</div>
+            <div class="hm-total">4</div>
+
+            <div class="hm-row-header">Dinastía Castilla<small>Cadena · sin venta</small></div>
+            <div class="hm-cell h0">·</div>
+            <div class="hm-cell h1">1</div>
+            <div class="hm-cell h1">1</div>
+            <div class="hm-cell h1">1</div>
+            <div class="hm-cell h1">1</div>
+            <div class="hm-total">4</div>
+
+            <div class="hm-row-header">Supermercado La 2000 Niquía<small>Retención sigue activa</small></div>
+            <div class="hm-cell h0">·</div>
+            <div class="hm-cell h0">·</div>
+            <div class="hm-cell h2">2</div>
+            <div class="hm-cell h1">1</div>
+            <div class="hm-cell h1">1</div>
+            <div class="hm-total">4</div>
+
+            <div class="hm-row-header">La Chinga Niquía<small>Peor tasa de agotados de la ruta</small></div>
+            <div class="hm-cell h0">·</div>
+            <div class="hm-cell hv">1</div>
+            <div class="hm-cell h1">1</div>
+            <div class="hm-cell h1">1</div>
+            <div class="hm-cell h0">·</div>
+            <div class="hm-total">3</div>
+
+            <div class="hm-row-header">Boom la 33<small>Descontinuado, sin visita desde jul. 2</small></div>
+            <div class="hm-cell h1">1</div>
+            <div class="hm-cell h0">·</div>
+            <div class="hm-cell h0">·</div>
+            <div class="hm-cell h0">·</div>
+            <div class="hm-cell h0">·</div>
+            <div class="hm-total">1</div>
+
+            <div class="hm-row-header">Boom la América<small>Suspendido, sin visita desde jul. 2</small></div>
+            <div class="hm-cell h1">1</div>
+            <div class="hm-cell h0">·</div>
+            <div class="hm-cell h0">·</div>
+            <div class="hm-cell h0">·</div>
+            <div class="hm-cell h0">·</div>
+            <div class="hm-total">1</div>
+
+            <div class="hm-row-header">Supermercado Mundo Oferta<small>PDV nuevo</small></div>
+            <div class="hm-cell h0">·</div>
+            <div class="hm-cell h0">·</div>
+            <div class="hm-cell h0">·</div>
+            <div class="hm-cell h0">·</div>
+            <div class="hm-cell h1">1</div>
+            <div class="hm-total">1</div>
+
+            <div class="hm-row-header">Maxiofertas Copacabana<small>PDV nuevo, ya cerró venta</small></div>
+            <div class="hm-cell h0">·</div>
+            <div class="hm-cell h0">·</div>
+            <div class="hm-cell h0">·</div>
+            <div class="hm-cell h0">·</div>
+            <div class="hm-cell hv">1</div>
+            <div class="hm-total">1</div>
+
+            <div class="hm-row-header" style="border-top: 1px solid var(--p-navy); padding-top: 18px; font-weight: 900;">Total semana</div>
+            <div class="hm-cell h3" style="min-height: 48px; font-size: 1rem; font-weight: 800;">14</div>
+            <div class="hm-cell h4" style="min-height: 48px; font-size: 1rem; font-weight: 800;">23</div>
+            <div class="hm-cell h4" style="min-height: 48px; font-size: 1rem; font-weight: 800;">20</div>
+            <div class="hm-cell h4" style="min-height: 48px; font-size: 1rem; font-weight: 800;">19</div>
+            <div class="hm-cell h4" style="min-height: 48px; font-size: 1rem; font-weight: 800;">21</div>
+            <div class="hm-total" style="border-top: 1px solid var(--p-navy); font-weight: 900; font-size: 1.2rem;">97</div>
+        </div>
+
+        <div class="hm-legend">
+            <div class="scale">
+                <span>Menos visitas</span>
+                <div class="scale-boxes">
+                    <span style="background: #f4f7fa;"></span>
+                    <span style="background: #d9e6ee;"></span>
+                    <span style="background: #a8c7de;"></span>
+                    <span style="background: var(--p-blue);"></span>
+                    <span style="background: var(--p-navy);"></span>
+                </div>
+                <span>Más visitas</span>
+            </div>
+            <div class="note-item"><span class="dot"></span> Semana con venta cerrada</div>
+            <div>24 ventas cerradas · 10 PDVs con al menos una</div>
+        </div>
+    </div>
+
+    <div class="table-wrapper">
+        <div class="table-container full">
+            <h3>No-venta, motivo por motivo</h3>
+            <p class="tbl-sub">23 visitas sin venta cerrada. La mitad quedó registrada como "Otro" en el formulario, así que fuimos a la observación de cada una para entender qué pasó realmente.</p>
+            <table class="table-data">
+                <tr><th>Motivo real</th><th>PDV(s)</th><th>Detalle</th><th class="num">Casos</th></tr>
+                <tr><td><span class="pill neutral">Mercadeo sin intento de venta</span></td><td>Dinastía SJ, Dinastía Plaza de Flores, Dinastía Castilla, La Bendición, Mercados La Raza, Merca Alex, Tropiexpress, La 80 Cabañas (x2), Sup. Mundo Oferta</td><td>Visita de inventario, precios o surtido; no se intentó vender ese día</td><td class="num">10</td></tr>
+                <tr><td><span class="pill accent">Medición de participación de marca</span></td><td>Tropiexpress, Mercados y Carnes O.R, Sup. La 2000 Niquía, Maxiofertas Niquía, La 80 Cabañas</td><td>Actividad nueva de campo, concentrada en los últimos días del corte (30-31 jul)</td><td class="num">5</td></tr>
+                <tr><td><span class="pill pos">Aún tiene inventario</span></td><td>Comerc. La 2000, La 80 Cabañas (x2), Mercados y Carnes O.R, La Chinca Bello</td><td>PDV surtido, no necesitaba reposición</td><td class="num">4</td></tr>
+                <tr><td><span class="pill neg">Descontinuación confirmada</span></td><td>Boom la 33</td><td>El comprador confirmó cambio de distribuidor y baja rotación</td><td class="num">1</td></tr>
+                <tr><td><span class="pill warn">Pérdida por promoción de la competencia</span></td><td>Mercados y Carnes O.R</td><td>El cliente compró AK-1 por una promoción de +$25.000</td><td class="num">1</td></tr>
+                <tr><td><span class="pill warn">Bodega cerrada</span></td><td>La 80 Cabañas</td><td>No se pudo gestionar nada ese día</td><td class="num">1</td></tr>
+                <tr><td><span class="pill accent">Hallazgo de precio en promoción</span></td><td>Comercializadora La 2000</td><td>El detergente de 425 g en promoción está codificado igual que el de 500 g sin promo — se están vendiendo al mismo precio</td><td class="num">1</td></tr>
+                <tr><td>Total no-venta</td><td>—</td><td>—</td><td class="num">23</td></tr>
+            </table>
+        </div>
+    </div>
+
+    <!-- SECCIÓN 02 · MERCADEO VS IMPULSO -->
+    <div class="section-hero">
+        <div class="num">02</div>
+        <h2 class="section-title">Mercadeo <em>vs. impulso</em></h2>
+    </div>
+    <p class="section-sub">Mercadeo es lo que se ejecuta en casi cualquier visita: inventario, precio, POP, competencia. Impulso es lo que depende de que ese día se venda algo: venta cerrada, muestras, Evacuador. La brecha entre los dos no cambió mucho desde el corte pasado, así que este volumen le da más espacio a dos temas puntuales dentro de mercadeo: precios y Evacuador.</p>
+
+    <div class="func-wrap">
+        <div class="func-block">
+            <div class="func-head">
+                <div class="func-ico"><i class="fa-solid fa-clipboard-list"></i></div>
+                <div><h3>Mercadeo</h3><div class="func-sub">Cobertura y ejecución</div></div>
+            </div>
+            <div class="func-list">
+                <div class="func-row"><span class="fr-lbl">Inventario registrado</span><span class="fr-val">96.9%</span></div>
+                <div class="func-row"><span class="fr-lbl">Chequeo de precios</span><span class="fr-val">75.3%</span></div>
+                <div class="func-row"><span class="fr-lbl">Chequeo de competencia</span><span class="fr-val">75.3%</span></div>
+                <div class="func-row"><span class="fr-lbl">POP instalado (PDVs)</span><span class="fr-val">9 de 18</span></div>
+                <div class="func-row"><span class="fr-lbl">Visitas con algún agotado</span><span class="fr-val">56.7%</span></div>
+                <div class="func-row"><span class="fr-lbl">Pipeline sugerido</span><span class="fr-val">$85.6 M</span></div>
+            </div>
+            <div class="func-note">94 de 97 visitas registran inventario. En precios, dos PDVs no tuvieron ningún chequeo este mes: Maxiofertas Copacabana (recién entró a la ruta) y Boom la América (sin visita hace un mes). En competencia, DERSA sigue de lejos como la referencia más vista (28% de 107 refs).</div>
+        </div>
+        <div class="func-block impulso">
+            <div class="func-head">
+                <div class="func-ico"><i class="fa-solid fa-bullhorn"></i></div>
+                <div><h3>Impulso</h3><div class="func-sub">Activación comercial</div></div>
+            </div>
+            <div class="func-list">
+                <div class="func-row"><span class="fr-lbl">Venta cerrada</span><span class="fr-val">24.7%</span></div>
+                <div class="func-row"><span class="fr-lbl">Muestras entregadas</span><span class="fr-val">14.4%</span></div>
+                <div class="func-row"><span class="fr-lbl">Evacuador activado</span><span class="fr-val">3.1%</span></div>
+                <div class="func-row"><span class="fr-lbl">Exhibición adicional</span><span class="fr-val">2.1%</span></div>
+                <div class="func-row"><span class="fr-lbl">Unidades vendidas</span><span class="fr-val">124 uds.</span></div>
+                <div class="func-row"><span class="fr-lbl">Ventas con Evacuador</span><span class="fr-val">3 de 24</span></div>
+            </div>
+            <div class="func-note">24 de 97 visitas cierran venta. Casi igual que el corte pasado. Abajo hay un vistazo más de cerca a esas ventas grandes y a qué tan bien está funcionando el Evacuador para capturarlas.</div>
+        </div>
+    </div>
+
+    <div class="chart-box">
+        <div class="cb-head">
+            <h3>Qué tarea se ejecuta en cada visita</h3>
+            <div class="cb-tag">Fig. 03</div>
+        </div>
+        <p class="cb-sub">Porcentaje de las 97 visitas donde se hizo cada tarea. Azul es mercadeo, naranja es impulso — y se nota a simple vista dónde está el problema.</p>
+        <div class="chart-container-tall"><canvas id="chartMercadeoImpulso"></canvas></div>
+    </div>
+
+    <div class="subsection-title">Chequeo de precios, con lupa</div>
+    <p class="section-sub" style="margin-top:0;">142 chequeos en el corte: 93 dentro de rango, 32 fuera y 17 que quedaron sin marcar dentro/fuera en el formulario (no los contamos ni a favor ni en contra, pero valen la pena revisar en la app). El dato importante no es el promedio del mes, es la trayectoria semana a semana.</p>
+
+    <div class="chart-split">
+        <div class="chart-box">
+            <div class="cb-head">
+                <h3>Precios fuera de rango, semana a semana</h3>
+                <div class="cb-tag">Fig. 04</div>
+            </div>
+            <p class="cb-sub">De 28.6% en la semana 27 bajó a menos de 10% en las semanas 28 y 29 — ahí sí se estaba corrigiendo. Pero en la semana 31 volvió a subir a 29.2%, casi al mismo nivel de donde arrancó el mes.</p>
+            <div class="chart-container-sm"><canvas id="chartPreciosSemanal"></canvas></div>
+        </div>
+        <div class="table-container">
+            <h3>Los dos precios que no se movieron</h3>
+            <p class="tbl-sub">Mismo PDV, mismo SKU, revisado varias veces, sin corrección.</p>
+            <table class="table-data">
+                <tr><th>PDV · SKU</th><th class="num">Último chequeo</th></tr>
+                <tr><td>Mercados y Carnes O.R · Fibrapro 3000 g</td><td class="num"><span class="pill neg">+25.4%</span></td></tr>
+                <tr><td>Maxiofertas Niquía · Fibrapro 3000 g</td><td class="num"><span class="pill neg">+35.4%</span></td></tr>
+            </table>
+            <p class="tbl-sub" style="margin-top:16px;">Mercados y Carnes O.R corrigió su precio a $16.990 entre el 6 y el 15 de julio, pero desde el 22 de julio está de nuevo en $21.300 — tres revisiones seguidas sin cambio. Maxiofertas Niquía va peor: pasó de $21.200 el 3 de julio a $23.000, y ahí se quedó en las dos últimas visitas.</p>
+        </div>
+    </div>
+
+    <div class="chart-box" style="border-top:3px solid var(--p-orange);">
+        <div class="cb-head">
+            <h3>Evacuador: qué ventas lo activaron y cuáles no</h3>
+            <div class="cb-tag">Fig. 05</div>
+        </div>
+        <p class="cb-sub">El campo de precio y subtotal por producto se empezó a registrar el 23 de julio, así que solo 7 de las 24 ventas cerradas del corte tienen un valor confiable para comparar — las otras 17 son de antes de ese cambio y no se pueden usar aquí. De esas 7, tres superaron los $30.000 y activaron el Evacuador; una los superó y no lo activó.</p>
+        <div class="chart-container-sm"><canvas id="chartEvacuador"></canvas></div>
+        <p class="tbl-sub" style="margin-top:18px;">La 80 Cabañas vendió $41.900 el 1 de agosto y quedó marcada "Entrega Evacuador: No". No necesariamente es un error — puede que ese día no hubiera Quita Grasa o Limpia Vidrios disponibles — pero vale la pena preguntarle a la mercaderista qué pasó, porque en las otras tres ventas grandes del corte sí se entregó.</p>
+    </div>
+
+    <!-- SECCIÓN 03 · PARTICIPACIÓN DE MARCA -->
+    <div class="section-hero">
+        <div class="num">03</div>
+        <h2 class="section-title">Participación de <em>la marca por semana</em></h2>
+    </div>
+    <p class="section-sub">Qué porcentaje de los PDVs visitados cada semana terminó cerrando una venta. Una nota aparte: en los últimos días del corte la mercaderista empezó a registrar explícitamente "medición de participación" en varias visitas (Tropiexpress, Mercados y Carnes O.R, Maxiofertas Niquía, entre otras) — parece que el tema ya se está mirando en campo, no solo en este informe.</p>
+
+    <div class="chart-box">
+        <div class="cb-head">
+            <h3>Unidades vendidas y penetración semanal</h3>
+            <div class="cb-tag">Fig. 06</div>
+        </div>
+        <p class="cb-sub">Barras: unidades vendidas. Línea: % de PDVs visitados que cerraron venta esa semana. No hay una tendencia limpia todavía — sube y baja de semana a semana, entre 21% y 46%.</p>
+        <div class="chart-container"><canvas id="chartParticipacion"></canvas></div>
+    </div>
+
+    <div class="kpi-row">
+        <div class="kpi-card">
+            <div class="k-ico"><i class="fa-solid fa-store"></i></div>
+            <div class="k-lbl">S27</div>
+            <h3>22.2<small>%</small></h3>
+            <div class="k-note">2 de 9 PDVs.</div>
+        </div>
+        <div class="kpi-card pos">
+            <div class="k-ico"><i class="fa-solid fa-store"></i></div>
+            <div class="k-lbl">S28</div>
+            <h3>46.2<small>%</small></h3>
+            <div class="k-note">6 de 13 PDVs.</div>
+        </div>
+        <div class="kpi-card warn">
+            <div class="k-ico"><i class="fa-solid fa-store"></i></div>
+            <div class="k-lbl">S29</div>
+            <h3>21.4<small>%</small></h3>
+            <div class="k-note">3 de 14 PDVs.</div>
+        </div>
+        <div class="kpi-card pos">
+            <div class="k-ico"><i class="fa-solid fa-store"></i></div>
+            <div class="k-lbl">S30</div>
+            <h3>46.2<small>%</small></h3>
+            <div class="k-note">6 de 13 PDVs.</div>
+        </div>
+    </div>
+    <div class="kpi-row" style="grid-template-columns: 1fr;">
+        <div class="kpi-card warn">
+            <div class="k-ico"><i class="fa-solid fa-store"></i></div>
+            <div class="k-lbl">S31 · última semana del corte</div>
+            <h3>30.8<small>%</small></h3>
+            <div class="k-note">4 de 13 PDVs cerraron venta — a mitad de camino entre el mejor y el peor dato del mes. Incluye la primera venta de Maxiofertas Copacabana, el PDV recién incorporado.</div>
+        </div>
+    </div>
+
+    <!-- SECCIÓN 04 · AGOTADOS POR TIPOLOGÍA -->
+    <div class="section-hero">
+        <div class="num">04</div>
+        <h2 class="section-title">Agotados por <em>tipología de cliente</em></h2>
+    </div>
+    <p class="section-sub">158 quiebres de stock en el corte, agrupados en Cadena (Dinastía: San Javier, Plaza de Flores, Castilla), Supermercado (Mercados y Carnes O.R, Mercados La Raza, Sup. La 2000 Niquía, Comerc. La 2000, La 80 Cabañas, Sup. Mundo Oferta) e Independiente (los 9 PDVs restantes). Los números casi no cambiaron frente al mes pasado.</p>
+
+    <div class="chart-split">
+        <div class="chart-box">
+            <div class="cb-head">
+                <h3>Agotados por tipología</h3>
+                <div class="cb-tag">Fig. 07</div>
+            </div>
+            <p class="cb-sub">Instancias acumuladas en el corte.</p>
+            <div class="chart-container-sm"><canvas id="chartAgotadosTipologia"></canvas></div>
+        </div>
+        <div class="chart-box">
+            <div class="cb-head">
+                <h3>Tasa de agotados por visita</h3>
+                <div class="cb-tag">Fig. 08</div>
+            </div>
+            <p class="cb-sub">Instancias ÷ visitas recibidas — el dato que de verdad compara parejo.</p>
+            <div class="chart-container-sm"><canvas id="chartTasaAgotados"></canvas></div>
+        </div>
+    </div>
+
+    <div class="table-wrapper">
+        <div class="table-container full">
+            <h3>Detalle por tipología</h3>
+            <p class="tbl-sub">Cadena Dinastía repite como la tasa más alta (3.07 agotados por visita), casi idéntica a la del corte anterior (3.08) — el problema de abastecimiento del cliente sigue sin resolverse. Merca Alex es el que más empeoró dentro de Independiente, de 13 a 22 instancias.</p>
+            <table class="table-data">
+                <tr><th>Tipología</th><th>PDVs con más instancias</th><th class="num">Visitas</th><th class="num">Instancias</th><th class="num">% del total</th><th class="num">Tasa / visita</th></tr>
+                <tr><td><span class="pill neg">Cadena</span></td><td>Plaza de Flores (21) · San Javier (17) · Castilla (8)</td><td class="num">15</td><td class="num">46</td><td class="num">29.1%</td><td class="num">3.07</td></tr>
+                <tr><td><span class="pill pos">Supermercado</span></td><td>La 80 Cabañas (14) · Comerc. La 2000 (9) · Mercados La Raza (4) · Sup. La 2000 Niquía (4)</td><td class="num">47</td><td class="num">31</td><td class="num">19.6%</td><td class="num">0.66</td></tr>
+                <tr><td><span class="pill warn">Independiente</span></td><td>La Chinga Niquía (29) · Merca Alex (22) · La Bendición (13) · otros 6</td><td class="num">35</td><td class="num">81</td><td class="num">51.3%</td><td class="num">2.31</td></tr>
+                <tr><td>Total</td><td>18 PDVs</td><td class="num">97</td><td class="num">158</td><td class="num">100%</td><td class="num">1.63</td></tr>
+            </table>
+        </div>
+    </div>
+
+    <!-- PLAN DE ACCIÓN -->
+    <div class="strategy-box">
+        <div class="kick">Plan de acción · próximas dos semanas</div>
+        <h3>Cinco frentes, uno por punto del informe</h3>
+        <p class="sub">Nada nuevo en la lista de temas, pero sí en la urgencia: dos de estos frentes llevan ya varios cortes sin moverse.</p>
+
+        <div class="strat-grid">
+            <div class="strat-item">
+                <h6><span class="st-ico"><i class="fa-solid fa-tag"></i></span>Corregir los dos precios estancados</h6>
+                <p>Mercados y Carnes O.R lleva tres visitas en $21.300 y Maxiofertas Niquía dos en $23.000. Ambos ya se habían corregido antes — hay que entender por qué se devolvieron y no solo pedir que se ajusten otra vez.</p>
+            </div>
+            <div class="strat-item">
+                <h6><span class="st-ico"><i class="fa-solid fa-truck-ramp-box"></i></span>Confirmar el caso de Evacuador sin activar</h6>
+                <p>La venta de $41.900 en La 80 Cabañas (1 ago) no registró entrega. Preguntar directamente si fue falta de producto en el kit o si simplemente no se ofreció.</p>
+            </div>
+            <div class="strat-item">
+                <h6><span class="st-ico"><i class="fa-solid fa-bullhorn"></i></span>Mover la aguja de impulso</h6>
+                <p>Con mercadeo resuelto en 97% de las visitas, la palanca que falta es venta cerrada y muestras. Ninguna de las dos se ha movido en dos cortes seguidos.</p>
+            </div>
+            <div class="strat-item">
+                <h6><span class="st-ico"><i class="fa-solid fa-box-open"></i></span>Escalar el abastecimiento de Cadena Dinastía</h6>
+                <p>Tasa de 3.07 agotados por visita, sin cambio real frente al corte anterior. El punto de contacto correcto sigue siendo el proveedor del cliente, no otra visita de reposición.</p>
+            </div>
+        </div>
+    </div>
+
+</div>
+
+<footer class="foot">
+    <div class="foot-in">
+        <div class="foot-top">
+            <div>
+                <div class="foot-brand">PQP<span class="accent">·</span>Intelligence</div>
+                <div class="foot-brand-sub">Ruta Mercaderismo · Portafolio Ultrex</div>
+            </div>
+            <div class="foot-col">
+                <h6>Cobertura</h6>
+                <p>Canal tradicional Medellín, Bello y Niquía.</p>
+                <p>18 puntos de venta activos.</p>
+                <p>10 categorías de portafolio.</p>
+            </div>
+            <div class="foot-col">
+                <h6>Metodología</h6>
+                <p>Captura en campo con módulos digitales por SKU, PDV y jornada.</p>
+                <p>Corte mensual, cierre siempre en sábado.</p>
+            </div>
+            <div class="foot-col">
+                <h6>Emisión</h6>
+                <p>Volumen 07 · Semanas 27-31.</p>
+                <p>Corte: sábado 01 de agosto de 2026.</p>
+                <p>Documento interno · PQP.</p>
+            </div>
+        </div>
+        <div class="foot-bottom">
+            <span>PQP · Todos los derechos reservados</span>
+            <span>97 visitas · 18 PDVs · 10 categorías</span>
+            <span>Próxima emisión · Corte sábado 08 de agosto</span>
+        </div>
+    </div>
+</footer>
+
+<script>
+Chart.register(ChartDataLabels);
+const NAVY = '#0b2545',
+    DEEP = '#13315c',
+    BLUE = '#1d4e89',
+    SKY = '#2e86ab',
+    AQUA = '#52b6c9',
+    MINT = '#7ec8b1',
+    FRESH = '#a8dadc',
+    SLATE = '#64748b',
+    SLATE2 = '#94a3b8',
+    POS = '#0e7a5f',
+    WARN = '#a86a1a',
+    NEG = '#a12b2b',
+    GOLD = '#a37b3a';
+
+const font = { family: 'Plus Jakarta Sans', weight: '600', size: 11 };
+const axisGrid = { grid: { color: '#eef2f6', drawTicks: false }, ticks: { color: SLATE, font, padding: 8 }, border: { display: false } };
+const axisPlain = { grid: { display: false, drawTicks: false }, ticks: { color: SLATE, font, padding: 8 }, border: { display: false } };
+
+// 1 · Cadencia
+new Chart(document.getElementById('chartCadencia'), {
+    type: 'bar',
+    data: {
+        labels: ['Mié 01', 'Jue 02', 'Vie 03', 'Sáb 04', 'Lun 06', 'Mar 07', 'Mié 08', 'Jue 09', 'Vie 10', 'Sáb 11', 'Mar 14', 'Mié 15', 'Jue 16', 'Vie 17', 'Sáb 18', 'Mar 21', 'Mié 22', 'Jue 23', 'Vie 24', 'Sáb 25', 'Lun 27', 'Mar 28', 'Mié 29', 'Jue 30', 'Vie 31', 'Sáb 01'],
+        datasets: [{
+            data: [3, 5, 4, 2, 3, 5, 4, 4, 5, 2, 4, 5, 4, 4, 3, 4, 5, 3, 5, 2, 5, 4, 3, 2, 5, 2],
+            backgroundColor: [AQUA, AQUA, AQUA, AQUA, NAVY, NAVY, NAVY, NAVY, NAVY, NAVY, BLUE, BLUE, BLUE, BLUE, BLUE, SLATE2, SLATE2, SLATE2, SLATE2, SLATE2, MINT, MINT, MINT, MINT, MINT, MINT],
+            borderRadius: 3, barPercentage: 0.65, categoryPercentage: 0.8
+        }]
+    },
+    options: {
+        maintainAspectRatio: false, responsive: true,
+        plugins: { legend: { display: false }, datalabels: { color: 'white', font: { family: 'Plus Jakarta Sans', weight: '800', size: 12 }, anchor: 'center', align: 'center' } },
+        scales: { y: { ...axisGrid, beginAtZero: true, ticks: { ...axisGrid.ticks, stepSize: 1 } }, x: axisPlain }
+    }
+});
+
+// 3 · Mercadeo vs Impulso coverage
+new Chart(document.getElementById('chartMercadeoImpulso'), {
+    type: 'bar',
+    data: {
+        labels: ['Inventario (Mercadeo)', 'Chequeo precios (Mercadeo)', 'Chequeo competencia (Mercadeo)', 'Algún agotado (Mercadeo)', 'POP instalado (Mercadeo)',
+            'Venta cerrada (Impulso)', 'Muestras entregadas (Impulso)', 'Exhibición adicional (Impulso)', 'Evacuador (Impulso)'],
+        datasets: [{
+            data: [96.9, 75.3, 75.3, 56.7, 15.5, 24.7, 14.4, 2.1, 3.1],
+            backgroundColor: [BLUE, BLUE, BLUE, BLUE, BLUE, WARN, WARN, WARN, WARN],
+            borderRadius: 3, barPercentage: 0.7
+        }]
+    },
+    options: {
+        indexAxis: 'y', maintainAspectRatio: false, responsive: true,
+        plugins: { legend: { display: false }, datalabels: { color: NAVY, font: { family: 'Plus Jakarta Sans', weight: '800', size: 12 }, anchor: 'end', align: 'end', offset: 8, formatter: (v) => v.toFixed(1) + '%' } },
+        scales: { x: { ...axisGrid, beginAtZero: true, max: 100, ticks: { ...axisGrid.ticks, callback: (v) => v + '%' } }, y: axisPlain }
+    }
+});
+
+// 4 · Precios semanal (combo)
+new Chart(document.getElementById('chartPreciosSemanal'), {
+    data: {
+        labels: ['Semana 27', 'Semana 28', 'Semana 29', 'Semana 30', 'Semana 31'],
+        datasets: [
+            { type: 'bar', label: 'Chequeos', data: [70, 21, 13, 14, 24], backgroundColor: SLATE2, borderRadius: 3, barPercentage: 0.55, yAxisID: 'y' },
+            { type: 'line', label: '% fuera de rango', data: [28.6, 9.5, 7.7, 14.3, 29.2], borderColor: NEG, backgroundColor: NEG, borderWidth: 3, pointRadius: 5, pointBackgroundColor: NEG, tension: 0.3, yAxisID: 'y1' }
+        ]
+    },
+    options: {
+        maintainAspectRatio: false, responsive: true,
+        plugins: {
+            legend: { position: 'bottom', labels: { font: { family: 'Plus Jakarta Sans', weight: '600', size: 10 }, color: SLATE, boxWidth: 12, boxHeight: 8 } },
+            datalabels: {
+                color: (ctx) => ctx.dataset.type === 'line' ? NEG : SLATE,
+                font: { family: 'Plus Jakarta Sans', weight: '800', size: 11 },
+                anchor: (ctx) => ctx.dataset.type === 'line' ? 'end' : 'center',
+                align: (ctx) => ctx.dataset.type === 'line' ? 'top' : 'center',
+                formatter: (v, ctx) => ctx.dataset.type === 'line' ? v.toFixed(1) + '%' : v
+            }
+        },
+        scales: {
+            y: { ...axisGrid, beginAtZero: true, position: 'left' },
+            y1: { beginAtZero: true, max: 35, position: 'right', grid: { display: false }, ticks: { color: SLATE, font, callback: (v) => v + '%' } },
+            x: axisPlain
+        }
+    }
+});
+
+// 5 · Evacuador comparacion
+new Chart(document.getElementById('chartEvacuador'), {
+    type: 'bar',
+    data: {
+        labels: ['La 80 Cabañas · 25 jul', 'Maxiofertas Copacabana · 01 ago', 'La Chinca Bello · 25 jul', 'La 80 Cabañas · 01 ago', 'Mtos. y Carnes O.R · 22-27 jul*', 'Dinastía Plaza Flores · 30 jul', 'Maxiofertas Niquía · 24 jul'],
+        datasets: [{
+            data: [261660, 103780, 53790, 41900, null, 16990, 7150],
+            backgroundColor: [POS, POS, POS, NEG, SLATE2, SLATE2, SLATE2],
+            borderRadius: 3, barPercentage: 0.65
+        }]
+    },
+    options: {
+        indexAxis: 'y', maintainAspectRatio: false, responsive: true,
+        plugins: {
+            legend: { display: false },
+            datalabels: { color: NAVY, font: { family: 'Plus Jakarta Sans', weight: '700', size: 11 }, anchor: 'end', align: 'end', offset: 6, formatter: (v) => v == null ? '' : '$' + v.toLocaleString('es-CO') }
+        },
+        scales: { x: { ...axisGrid, beginAtZero: true, ticks: { ...axisGrid.ticks, callback: (v) => '$' + (v/1000) + 'K' } }, y: axisPlain }
+    }
+});
+
+// 6 · Participacion semanal (combo)
+new Chart(document.getElementById('chartParticipacion'), {
+    data: {
+        labels: ['Semana 27', 'Semana 28', 'Semana 29', 'Semana 30', 'Semana 31'],
+        datasets: [
+            { type: 'bar', label: 'Unidades vendidas', data: [58, 19, 17, 21, 9], backgroundColor: NAVY, borderRadius: 3, barPercentage: 0.5, yAxisID: 'y' },
+            { type: 'line', label: '% PDVs con venta', data: [22.2, 46.2, 21.4, 46.2, 30.8], borderColor: MINT, backgroundColor: MINT, borderWidth: 3, pointRadius: 5, pointBackgroundColor: MINT, tension: 0.3, yAxisID: 'y1' }
+        ]
+    },
+    options: {
+        maintainAspectRatio: false, responsive: true,
+        plugins: {
+            legend: { position: 'bottom', labels: { font: { family: 'Plus Jakarta Sans', weight: '600', size: 11 }, color: SLATE, boxWidth: 14, boxHeight: 8 } },
+            datalabels: {
+                color: (ctx) => ctx.dataset.type === 'line' ? DEEP : 'white',
+                font: { family: 'Plus Jakarta Sans', weight: '800', size: 12 },
+                anchor: (ctx) => ctx.dataset.type === 'line' ? 'end' : 'center',
+                align: (ctx) => ctx.dataset.type === 'line' ? 'top' : 'center',
+                formatter: (v, ctx) => ctx.dataset.type === 'line' ? v.toFixed(1) + '%' : v
+            }
+        },
+        scales: {
+            y: { ...axisGrid, beginAtZero: true, position: 'left', title: { display: true, text: 'Uds. vendidas', color: SLATE, font } },
+            y1: { beginAtZero: true, max: 55, position: 'right', grid: { display: false }, ticks: { color: SLATE, font, callback: (v) => v + '%' }, title: { display: true, text: '% PDVs con venta', color: SLATE, font } },
+            x: axisPlain
+        }
+    }
+});
+
+// 7 · Agotados por tipologia
+new Chart(document.getElementById('chartAgotadosTipologia'), {
+    type: 'doughnut',
+    data: {
+        labels: ['Independiente', 'Cadena', 'Supermercado'],
+        datasets: [{ data: [81, 46, 31], backgroundColor: [WARN, NEG, POS], borderColor: 'white', borderWidth: 3 }]
+    },
+    options: {
+        maintainAspectRatio: false, responsive: true, cutout: '60%',
+        plugins: {
+            legend: { position: 'bottom', labels: { font: { family: 'Plus Jakarta Sans', weight: '600', size: 11 }, padding: 12, boxWidth: 10, boxHeight: 10, color: SLATE } },
+            datalabels: { color: 'white', font: { family: 'Plus Jakarta Sans', weight: '800', size: 13 }, formatter: (v) => v }
+        }
+    }
+});
+
+// 8 · Tasa agotados por visita
+new Chart(document.getElementById('chartTasaAgotados'), {
+    type: 'bar',
+    data: {
+        labels: ['Cadena', 'Independiente', 'Supermercado'],
+        datasets: [{ data: [3.07, 2.31, 0.66], backgroundColor: [NEG, WARN, POS], borderRadius: 3, barPercentage: 0.5 }]
+    },
+    options: {
+        maintainAspectRatio: false, responsive: true,
+        plugins: { legend: { display: false }, datalabels: { color: 'white', font: { family: 'Plus Jakarta Sans', weight: '800', size: 14 }, anchor: 'center', align: 'center', formatter: (v) => v.toFixed(2) } },
+        scales: { y: { ...axisGrid, beginAtZero: true }, x: axisPlain }
+    }
+});
+</script>
+
+</body>
+</html>
