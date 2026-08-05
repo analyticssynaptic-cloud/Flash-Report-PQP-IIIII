@@ -242,10 +242,10 @@ body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: var(--p-s
                 </div>
             </div>
             <div class="exec-item">
-                <div class="ico"><i class="fa-solid fa-truck-ramp-box"></i></div>
+                <div class="ico"><i class="fa-solid fa-ruler-horizontal"></i></div>
                 <div>
-                    <h4>04 · Evacuador activo en el PDV nuevo</h4>
-                    <p>Una entrega esta semana: $103.780 en Maxiofertas Copacabana, la primera venta registrada de ese punto.</p>
+                    <h4>04 · Nueva medición: espacio de percha por categoría</h4>
+                    <p>Arrancó el seguimiento de cuánto lineal de percha ocupa Ultrex frente a la categoría. En Detergente en Polvo, ningún PDV medido supera el 10% — ni siquiera Mercados y Carnes O.R, el que más vende de la ruta (6.62%).</p>
                 </div>
             </div>
             <div class="exec-item">
@@ -419,6 +419,36 @@ body { font-family: 'Plus Jakarta Sans', sans-serif; background-color: var(--p-s
     </div>
     <p class="section-sub">30.8% queda apenas por debajo del promedio del mes — dentro del rango normal de variación, ni la mejor ni la peor semana de julio.</p>
 
+    <div class="subsection-title">Participación de marca por categoría (share of shelf)</div>
+    <p class="section-sub" style="margin-top:0;">Esta semana arrancó una medición nueva en campo: cuánto espacio lineal de percha ocupa Ultrex frente al total de esa categoría en el punto de venta (centímetros de Ultrex ÷ centímetros totales de la categoría, por entrepaños y caras). Es un dato distinto a la penetración de arriba — mide presencia física en la góndola, no ventas. Todavía está en despliegue: 6 de los 15 PDVs de este seguimiento ya tienen al menos una categoría medida.</p>
+
+    <div class="chart-box">
+        <div class="cb-head"><h3>Share of shelf en Detergente en Polvo</h3><div class="cb-tag">Fig. 05</div></div>
+        <p class="cb-sub">Es la única categoría medida en los 6 PDVs que ya tienen dato. En todos los casos Ultrex ocupa menos del 10% del espacio lineal de la categoría — incluyendo Mercados y Carnes O.R, que es el PDV que más vende de toda la ruta.</p>
+        <div class="chart-container-sm"><canvas id="chartShareShelf"></canvas></div>
+    </div>
+
+    <div class="table-container full" style="margin-bottom:26px;">
+        <h3>Share of shelf por PDV y categoría</h3>
+        <p class="tbl-sub">"—" significa que esa categoría todavía no se ha medido en ese punto, no que la participación sea cero.</p>
+        <table class="table-data">
+            <tr><th>PDV</th><th class="num">Suavizante</th><th class="num">Det. Líquido</th><th class="num">Det. Polvo</th><th class="num">Quitamanchas</th><th class="num">Lavaloza</th></tr>
+            <tr><td>La 80 Cabañas</td><td class="num">4.10%</td><td class="num">2.10%</td><td class="num">5.10%</td><td class="num">6.00%</td><td class="num">—</td></tr>
+            <tr><td>Mercados y Carnes O.R</td><td class="num">—</td><td class="num">—</td><td class="num">6.62%</td><td class="num">—</td><td class="num">—</td></tr>
+            <tr><td>Maxiofertas Niquía</td><td class="num">10.90%</td><td class="num">—</td><td class="num">6.80%</td><td class="num">—</td><td class="num">—</td></tr>
+            <tr><td>Dinastía Plaza De Flores</td><td class="num">—</td><td class="num">7.97%</td><td class="num">7.97%</td><td class="num">—</td><td class="num">—</td></tr>
+            <tr><td>Tropiexpress</td><td class="num">4.61%</td><td class="num">9.35%</td><td class="num">9.35%</td><td class="num">7.17%</td><td class="num">—</td></tr>
+            <tr><td>Supermercado Mundo Oferta</td><td class="num">6.30%</td><td class="num">7.99%</td><td class="num">8.00%</td><td class="num">6.40%</td><td class="num">1.56%</td></tr>
+            <tr><td>Otros 9 PDVs de la ruta</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">—</td><td class="num">—</td></tr>
+        </table>
+    </div>
+
+    <div class="func-wrap" style="grid-template-columns: 1fr;">
+        <div class="func-block">
+            <div class="func-note" style="margin-top:0;border-top:none;padding-top:0;"><strong>Lectura del corte:</strong> Tropiexpress es el punto con la presencia más consistente — está entre los dos valores más altos en 3 de las 4 categorías que tiene medidas (9.35% líquido, 9.35% polvo, 7.17% quitamanchas). Maxiofertas Niquía tiene el valor individual más alto de toda la tabla (10.90% en suavizantes). El hallazgo que más vale la pena mirar es Mercados y Carnes O.R: siendo el PDV que más vende de la ruta, su espacio de percha en Detergente en Polvo es apenas 6.62% — la venta ahí no depende de tener más espacio físico que la competencia, lo cual abre una pregunta legítima de cuánto más podría vender si se negocia más espacio de percha en ese punto.</div>
+        </div>
+    </div>
+
     <!-- 04 -->
     <div class="section-hero"><div class="num">04</div><h2 class="section-title">Agotados por <em>tipología de cliente</em></h2></div>
     <p class="section-sub">34 quiebres de stock esta semana. Así quedaron los PDVs visitados en cada tipología (algunos PDVs de la ruta no tuvieron visita esta semana y no entran en el conteo):</p>
@@ -523,6 +553,17 @@ new Chart(document.getElementById('chartCadencia'), {
     options: { maintainAspectRatio: false, responsive: true,
         plugins: { legend: { display: false }, datalabels: { color: 'white', font: { family: 'Plus Jakarta Sans', weight: '800', size: 14 }, anchor: 'center', align: 'center' } },
         scales: { y: { ...axisGrid, beginAtZero: true, ticks: { ...axisGrid.ticks, stepSize: 1 } }, x: axisPlain } }
+});
+
+new Chart(document.getElementById('chartShareShelf'), {
+    type: 'bar',
+    data: {
+        labels: ['Mercados y Carnes O.R','La 80 Cabañas','Maxiofertas Niquía','Dinastía Plaza De Flores','Supermercado Mundo Oferta','Tropiexpress'],
+        datasets: [{ data: [6.62,5.10,6.80,7.97,8.00,9.35], backgroundColor: [BLUE,BLUE,BLUE,BLUE,BLUE,MINT], borderRadius: 3, barPercentage: 0.6 }]
+    },
+    options: { indexAxis: 'y', maintainAspectRatio: false, responsive: true,
+        plugins: { legend: { display: false }, datalabels: { color: NAVY, font: { family: 'Plus Jakarta Sans', weight: '800', size: 12 }, anchor: 'end', align: 'end', offset: 6, formatter: (v) => v.toFixed(2) + '%' } },
+        scales: { x: { ...axisGrid, beginAtZero: true, max: 12, ticks: { ...axisGrid.ticks, callback: (v) => v + '%' } }, y: axisPlain } }
 });
 
 new Chart(document.getElementById('chartAgotadosTipologia'), {
